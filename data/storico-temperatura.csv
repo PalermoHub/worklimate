@@ -331013,3 +331013,392 @@ timestamp,comune,provincia,temperatura
 2026-12-16T15:52:27.236Z,2026-12-16,mercoledì,16,Sortino,SR,9.7
 2026-12-16T15:52:27.236Z,2026-12-16,mercoledì,16,Portopalo di Capo Passero,SR,13.9
 2026-12-16T15:52:27.236Z,2026-12-16,mercoledì,16,Priolo Gargallo,SR,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alcamo,TP,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Buseto Palizzolo,TP,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Calatafimi-Segesta,TP,10.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campobello di Mazara,TP,8.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castellammare del Golfo,TP,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castelvetrano,TP,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Custonaci,TP,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Erice,TP,12.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Favignana,TP,13.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gibellina,TP,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Marsala,TP,12
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mazara del Vallo,TP,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Paceco,TP,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pantelleria,TP,13.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Partanna,TP,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Poggioreale,TP,4.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Salaparuta,TP,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Salemi,TP,9.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Ninfa,TP,10.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Vito Lo Capo,TP,13.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Trapani,TP,11.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Valderice,TP,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Vita,TP,9.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Petrosino,TP,7.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Misiliscemi,TP,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alia,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alimena,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aliminusa,PA,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Altavilla Milicia,PA,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Altofonte,PA,4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bagheria,PA,10.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Balestrate,PA,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Baucina,PA,7.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Belmonte Mezzagno,PA,4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bisacquino,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bolognetta,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bompietro,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Borgetto,PA,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caccamo,PA,3.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caltavuturo,PA,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campofelice di Fitalia,PA,4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campofelice di Roccella,PA,7.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campofiorito,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Camporeale,PA,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Capaci,PA,10.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Carini,PA,10.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castelbuono,PA,9.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Casteldaccia,PA,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castellana Sicula,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castronovo di Sicilia,PA,2.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cefalà Diana,PA,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cefalù,PA,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cerda,PA,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Chiusa Sclafani,PA,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ciminna,PA,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cinisi,PA,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Collesano,PA,10
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Contessa Entellina,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Corleone,PA,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ficarazzi,PA,10.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gangi,PA,3.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Geraci Siculo,PA,6.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Giardinello,PA,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Giuliana,PA,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Godrano,PA,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gratteri,PA,9.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Isnello,PA,1.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Isola delle Femmine,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Lascari,PA,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Lercara Friddi,PA,6.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Marineo,PA,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mezzojuso,PA,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Misilmeri,PA,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Monreale,PA,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montelepre,PA,10.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montemaggiore Belsito,PA,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Palazzo Adriano,PA,5.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Palermo,PA,11
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Partinico,PA,7.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Petralia Soprana,PA,4.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Petralia Sottana,PA,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Piana degli Albanesi,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Polizzi Generosa,PA,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pollina,PA,8.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Prizzi,PA,4.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccamena,PA,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccapalumba,PA,3.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Cipirello,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Giuseppe Jato,PA,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Mauro Castelverde,PA,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Cristina Gela,PA,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Flavia,PA,10.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sciara,PA,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sclafani Bagni,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Termini Imerese,PA,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Terrasini,PA,7.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Torretta,PA,10.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Trabia,PA,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Trappeto,PA,7.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Valledolmo,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ventimiglia di Sicilia,PA,7.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Vicari,PA,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villabate,PA,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villafrati,PA,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Scillato,PA,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Blufi,PA,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alcara li Fusi,ME,1.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alì,ME,7.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alì Terme,ME,10.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Antillo,ME,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Barcellona Pozzo di Gotto,ME,12.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Basicò,ME,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Brolo,ME,11
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Capizzi,ME,3.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Capo d'Orlando,ME,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Capri Leone,ME,9.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caronia,ME,9.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Casalvecchio Siculo,ME,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castel di Lucio,ME,7.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castell'Umberto,ME,5.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castelmola,ME,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castroreale,ME,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cesarò,ME,4.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Condrò,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Falcone,ME,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ficarra,ME,5.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Fiumedinisi,ME,7.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Floresta,ME,5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Fondachelli-Fantina,ME,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Forza d'Agrò,ME,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Francavilla di Sicilia,ME,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Frazzanò,ME,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Furci Siculo,ME,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Furnari,ME,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gaggi,ME,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Galati Mamertino,ME,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gallodoro,ME,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Giardini-Naxos,ME,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gioiosa Marea,ME,6.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Graniti,ME,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gualtieri Sicaminò,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Itala,ME,10.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Leni,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Letojanni,ME,12.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Librizzi,ME,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Limina,ME,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Lipari,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Longi,ME,3.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Malfa,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Malvagna,ME,2.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mandanici,ME,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mazzarrà Sant'Andrea,ME,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Merì,ME,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Messina,ME,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Milazzo,ME,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Militello Rosmarino,ME,6.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mirto,ME,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mistretta,ME,4.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Moio Alcantara,ME,2.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Monforte San Giorgio,ME,10.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mongiuffi Melia,ME,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montagnareale,ME,6.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montalbano Elicona,ME,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Motta Camastra,ME,5.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Motta d'Affermo,ME,7.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Naso,ME,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Nizza di Sicilia,ME,7.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Novara di Sicilia,ME,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Oliveri,ME,11.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pace del Mela,ME,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pagliara,ME,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Patti,ME,10.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pettineo,ME,7.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Piraino,ME,11
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Raccuja,ME,5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Reitano,ME,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccafiorita,ME,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccalumera,ME,11.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccavaldina,ME,10.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Roccella Valdemone,ME,6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Rodì Milici,ME,6.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Rometta,ME,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Filippo del Mela,ME,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Fratello,ME,4.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Marco d'Alunzio,ME,7.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Pier Niceto,ME,10.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Piero Patti,ME,5.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Salvatore di Fitalia,ME,5.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Domenica Vittoria,ME,2.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Agata di Militello,ME,12.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Alessio Siculo,ME,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Lucia del Mela,ME,5.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Marina Salina,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Angelo di Brolo,ME,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Teresa di Riva,ME,10
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Teodoro,ME,4.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santo Stefano di Camastra,ME,12.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Saponara,ME,6.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Savoca,ME,10
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Scaletta Zanclea,ME,12.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sinagra,ME,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Spadafora,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Taormina,ME,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Torregrotta,ME,8.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Tortorici,ME,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Tripi,ME,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Tusa,ME,9.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ucria,ME,5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Valdina,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Venetico,ME,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villafranca Tirrena,ME,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Terme Vigliatore,ME,11.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Acquedolci,ME,12.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Torrenova,ME,9.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Agrigento,AG,12.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Alessandria della Rocca,AG,9.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aragona,AG,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bivona,AG,4.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Burgio,AG,6.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Calamonaci,AG,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caltabellotta,AG,9.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Camastra,AG,9.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cammarata,AG,3.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campobello di Licata,AG,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Canicattì,AG,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Casteltermini,AG,7.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castrofilippo,AG,6.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cattolica Eraclea,AG,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cianciana,AG,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Comitini,AG,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Favara,AG,12.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Grotte,AG,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Joppolo Giancaxio,AG,7.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Licata,AG,11.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Lucca Sicula,AG,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Menfi,AG,12.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montallegro,AG,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montevago,AG,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Naro,AG,9.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Palma di Montechiaro,AG,11.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Porto Empedocle,AG,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Racalmuto,AG,6.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Raffadali,AG,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ravanusa,AG,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Realmonte,AG,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ribera,AG,7.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sambuca di Sicilia,AG,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Biagio Platani,AG,3.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Giovanni Gemini,AG,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Elisabetta,AG,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Margherita di Belice,AG,7.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Angelo Muxaro,AG,3.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santo Stefano Quisquina,AG,4.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sciacca,AG,9.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Siculiana,AG,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villafranca Sicula,AG,9.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Acquaviva Platani,CL,7.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bompensiere,CL,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Butera,CL,10.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caltanissetta,CL,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Campofranco,CL,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Delia,CL,7.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gela,CL,4.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Marianopoli,CL,7.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mazzarino,CL,5.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Milena,CL,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Montedoro,CL,4.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mussomeli,CL,6.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Niscemi,CL,9.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Resuttano,CL,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Riesi,CL,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Cataldo,CL,2.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Caterina Villarmosa,CL,5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Serradifalco,CL,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sommatino,CL,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sutera,CL,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Vallelunga Pratameno,CL,4.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villalba,CL,7.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Agira,EN,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aidone,EN,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Assoro,EN,9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Barrafranca,EN,7.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Calascibetta,EN,6.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Catenanuova,EN,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Centuripe,EN,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cerami,EN,2.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Enna,EN,5.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gagliano Castelferrato,EN,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Leonforte,EN,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Nicosia,EN,4.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Nissoria,EN,7.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Piazza Armerina,EN,0.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pietraperzia,EN,2.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Regalbuto,EN,5.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sperlinga,EN,4.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Troina,EN,4.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Valguarnera Caropepe,EN,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Villarosa,EN,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aci Bonaccorsi,CT,6.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aci Castello,CT,9.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aci Catena,CT,9.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Acireale,CT,8.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Aci Sant'Antonio,CT,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Adrano,CT,0.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Belpasso,CT,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Biancavilla,CT,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Bronte,CT,4.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Calatabiano,CT,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Caltagirone,CT,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Camporotondo Etneo,CT,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castel di Iudica,CT,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Castiglione di Sicilia,CT,6.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Catania,CT,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Fiumefreddo di Sicilia,CT,7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Giarre,CT,11.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Grammichele,CT,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Gravina di Catania,CT,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Licodia Eubea,CT,4.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Linguaglossa,CT,3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Maletto,CT,4.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mascali,CT,9.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mascalucia,CT,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Militello in Val di Catania,CT,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Milo,CT,6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mineo,CT,8.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mirabella Imbaccari,CT,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Misterbianco,CT,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Motta Sant'Anastasia,CT,7.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Nicolosi,CT,3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Palagonia,CT,9.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Paternò,CT,4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pedara,CT,3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Piedimonte Etneo,CT,3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Raddusa,CT,13.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ramacca,CT,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Randazzo,CT,4.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Riposto,CT,8.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Cono,CT,7.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Giovanni la Punta,CT,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Gregorio di Catania,CT,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Michele di Ganzaria,CT,5.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,San Pietro Clarenza,CT,7.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Agata li Battiati,CT,11.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sant'Alfio,CT,6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Maria di Licodia,CT,8.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Venerina,CT,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Scordia,CT,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Trecastagni,CT,3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Tremestieri Etneo,CT,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Valverde,CT,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Viagrande,CT,6.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Vizzini,CT,5.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Zafferana Etnea,CT,6.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Mazzarrone,CT,5.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Maniace,CT,4.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ragalna,CT,3.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Acate,RG,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Chiaramonte Gulfi,RG,5.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Comiso,RG,6.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Giarratana,RG,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ispica,RG,8.1
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Modica,RG,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Monterosso Almo,RG,6.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pozzallo,RG,8.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ragusa,RG,7.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Santa Croce Camerina,RG,10.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Scicli,RG,9.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Vittoria,RG,8.3
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Augusta,SR,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Avola,SR,10.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Buccheri,SR,6.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Buscemi,SR,5.9
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Canicattini Bagni,SR,11.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Carlentini,SR,6.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Cassaro,SR,2.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Ferla,SR,6.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Floridia,SR,11.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Francofonte,SR,10.2
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Lentini,SR,7.4
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Melilli,SR,9.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Noto,SR,9.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Pachino,SR,9.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Palazzolo Acreide,SR,2.6
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Rosolini,SR,6.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Siracusa,SR,8.8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Solarino,SR,6.7
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Sortino,SR,8
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Portopalo di Capo Passero,SR,9.5
+2026-12-16T22:55:11.176Z,2026-12-16,mercoledì,23,Priolo Gargallo,SR,9.6
